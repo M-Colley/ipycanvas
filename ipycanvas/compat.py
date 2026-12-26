@@ -24,7 +24,7 @@ else:
     class Canvas(CanvasBase):
         """Compatibility layer for offscreen canvas and regular canvas."""
         
-        def initialize():
+        def initialize(self):
             """
                 After the canvas has been displayed, we need to call this method to initialize the canvas.
                 This method can only be used when the display method has been called in a **different cell**.
